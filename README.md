@@ -71,14 +71,12 @@ Keyboard shortcuts: `Ctrl+N` add bot · `Ctrl+F` filter log · `F5` reload `bots
 ## Installation
 
 ```powershell
-git clone https://github.com/<your-username>/bot-suite.git
-cd bot-suite
+git clone https://github.com/DiveDevil-oss/bot_suite_-hosting.git
+cd bot_suite_-hosting
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
-
-> Replace `<your-username>` with the GitHub account that hosts this repository.
 
 ## Running the panel
 

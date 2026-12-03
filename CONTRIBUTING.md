@@ -5,8 +5,8 @@ Thanks for your interest in improving Bot Suite.
 ## Development setup
 
 ```powershell
-git clone https://github.com/<your-username>/bot-suite.git
-cd bot-suite
+git clone https://github.com/DiveDevil-oss/bot_suite_-hosting.git
+cd bot_suite_-hosting
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt -r requirements-dev.txt
