@@ -1,0 +1,26 @@
+{
+  "demo_bot": {
+    "working_dir": "bots/demo_bot",
+    "entry": "main.py",
+    "auto_start": false,
+    "restart_policy": "never",
+    "restart_limit": 10,
+    "restart_backoff_sec": 3.0,
+    "python": "",
+    "watchdog_sec": 0,
+    "log_max_mb": 5.0,
+    "log_backups": 3
+  },
+  "demo_rag_bot": {
+    "working_dir": "bots/demo_rag_bot",
+    "entry": "main.py",
+    "auto_start": false,
+    "restart_policy": "never",
+    "restart_limit": 10,
+    "restart_backoff_sec": 3.0,
+    "python": "",
+    "watchdog_sec": 0,
+    "log_max_mb": 5.0,
+    "log_backups": 3
+  }
+}

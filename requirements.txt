@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+psutil>=5.9
+pystray>=0.19
+pillow>=10
+discord.py>=2.3.2

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Runtime files written by the bots / control panel
+bot.log
+status.json
+*.tmp
+bots.json.tmp
+
+# Secrets (bot tokens, API keys) - never commit these
+.env
+*.env
+token.txt
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Your own list of bots (may contain local paths). The panel creates it from
+# bots.example.json on first run.
+bots.json
+
+# Control panel window settings (size, theme, last selected bot)
+.ui_settings.json
+
+# Written by run_ui.py if the panel crashes on startup
+ui_crash.log
+
+# Runtime files written by the panel / SDK
+.runtime.json
+.show_request
+.stop_request
+bot.log.*
+status.json.tmp
+
+# Built app (build_exe.cmd)
+BotSuite.exe
+
+# Test cache
+.pytest_cache/
+
+# Logs / local data
+*.log
