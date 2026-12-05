@@ -1,12 +1,23 @@
 # Bot Suite
 
-A standalone Windows control panel for hosting and supervising several bots on one machine.
-Start, stop and restart bots, watch their live logs and health, get alerted when one crashes,
-and let the panel restart it for you, all from one window or the system tray.
+**Self-host and supervise your Discord bots and Python scripts on Windows from one desktop control panel.**
+
+![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+Bot Suite is a free, open-source bot manager and process supervisor for Windows. Run several bots on
+one PC, then start, stop and restart them, watch their live logs, CPU and memory, and let it restart a bot
+automatically when it crashes or freezes. You get a desktop or Discord webhook alert when that happens,
+all from one window or the system tray. Think of it as a simple, GUI alternative to PM2, NSSM or
+a pile of console windows for hosting bots at home.
 
 Bots can be anything runnable: Python scripts (with or without their own virtual environment),
 `.bat` / `.cmd` / `.ps1` scripts, or `.exe` files. Python bots can optionally use the small
 bundled SDK for health reporting and clean shutdown.
+
+**Good for:** hosting Discord bots (discord.py) on your own PC, keeping Telegram, Twitch or trading
+bots running 24/7, and supervising any long-running Python script or worker with auto-restart and logs.
 
 <!-- Placeholder: add a screenshot of the panel, e.g. docs/screenshot.png -->
 <!-- ![Bot Suite control panel](docs/screenshot.png) -->
